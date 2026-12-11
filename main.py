@@ -1,8 +1,8 @@
 import os
 
 TEXT = (
-    "Read the brief twice, verify the output before claiming done, and show "
-    "your work when stuck \u2014 a checked 'not yet' beats a confident fake."
+    "Day one: restate the task in 1 line, run the smallest test before "
+    "saying done, and paste the exact error when stuck\u2014never guess silently."
 )
 
 
